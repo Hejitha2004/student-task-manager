@@ -62,51 +62,7 @@ The project follows a simple application-to-DevOps workflow:
 7. Use Terraform to provision and manage a local Docker container.
 
 ### Architecture Overview
-
-```text
-          Developer
-              |
-              v
-       Python Flask App
-              |
-              v
-          SQLite DB
-              |
-              v
-          Dockerfile
-              |
-              v
-        Docker Image
-              |
-              v
-       Docker Compose
-              |
-              v
-       Running Container
-              |
-              v
-          GitHub
-              |
-              v
-       GitHub Actions
-              |
-        +-----+------+
-        |            |
-        v            v
-   Run Pytest    Build Docker
-        |            |
-        +-----+------+
-              |
-              v
-          Terraform
-              |
-              v
-       Docker Provider
-              |
-              v
-   Terraform-managed
-       Container
-```
+<img width="1848" height="1212" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/b84ca0cc-bcfb-4f61-ae89-d757fc02e77a" />
 
 ## Project Structure
 
