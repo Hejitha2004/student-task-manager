@@ -1,0 +1,303 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #1e293b;
+}
+
+.header {
+    background: #ffffff;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.header h1 {
+    color: #4f46e5;
+    font-size: 26px;
+}
+
+.header p {
+    color: #64748b;
+    margin-top: 5px;
+}
+
+.header-tag {
+    background: #eef2ff;
+    color: #4f46e5;
+    padding: 9px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.container {
+    width: 86%;
+    max-width: 1400px;
+    margin: 35px auto;
+}
+
+.welcome {
+    background: #4f46e5;
+    color: white;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.welcome h2 {
+    margin-bottom: 10px;
+}
+
+.welcome p {
+    color: #e0e7ff;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.stat-card {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+}
+
+.stat-card span {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.stat-card h2 {
+    margin-top: 12px;
+    font-size: 30px;
+    color: #4f46e5;
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: 0.8fr 1.4fr;
+    gap: 22px;
+    align-items: start;
+}
+
+.panel {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+}
+
+.panel h2 {
+    font-size: 20px;
+}
+
+.subtitle {
+    color: #94a3b8;
+    font-size: 13px;
+    margin: 8px 0 22px;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin: 15px 0 7px;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #dbe1ea;
+    border-radius: 7px;
+    font-size: 14px;
+    background: white;
+}
+
+textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 7px;
+    padding: 10px 15px;
+    font-weight: bold;
+}
+
+.primary-btn {
+    background: #4f46e5;
+    color: white;
+    width: 100%;
+    margin-top: 20px;
+    padding: 13px;
+}
+
+.task-card {
+    border: 1px solid #e5e7eb;
+    border-radius: 9px;
+    padding: 18px;
+    margin-bottom: 15px;
+}
+
+.task-heading, .task-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.task-heading h3 {
+    font-size: 16px;
+    overflow-wrap: anywhere;
+}
+
+.priority {
+    font-size: 11px;
+    padding: 5px 9px;
+    border-radius: 15px;
+}
+
+.priority.high {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.priority.medium {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.priority.low {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.description {
+    color: #64748b;
+    font-size: 13px;
+    margin: 13px 0;
+}
+
+.task-meta {
+    font-size: 12px;
+    color: #64748b;
+    margin-bottom: 15px;
+}
+
+.status {
+    background: #eef2ff;
+    color: #4338ca;
+    padding: 5px 9px;
+    border-radius: 15px;
+}
+
+.task-actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.task-actions form {
+    display: flex;
+    gap: 7px;
+}
+
+.task-actions select {
+    width: auto;
+    max-width: 150px;
+}
+
+.update-btn {
+    background: #e0e7ff;
+    color: #4338ca;
+}
+
+.delete-btn {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 50px 15px;
+    color: #64748b;
+}
+
+.empty-state p {
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+.alert {
+    padding: 13px;
+    margin-bottom: 20px;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+.alert.success {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.alert.error {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+@media (max-width: 850px) {
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        width: 92%;
+    }
+}
+
+@media (max-width: 500px) {
+    .header {
+        padding: 18px 4%;
+    }
+
+    .header-tag {
+        display: none;
+    }
+
+    .stats {
+        gap: 10px;
+    }
+
+    .task-actions {
+        flex-direction: column;
+    }
+
+    .task-actions form {
+        width: 100%;
+    }
+}
