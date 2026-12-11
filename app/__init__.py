@@ -1,7 +1,9 @@
+
 import os
 from flask import Flask, g
 
-def create_app():
+
+def create_app(test_config=None):
     app = Flask(__name__, instance_relative_config=True)
 
     app.config["SECRET_KEY"] = os.environ.get(
@@ -11,6 +13,10 @@ def create_app():
     app.config["DATABASE"] = os.path.join(
         app.instance_path, "tasks.db"
     )
+
+    # Apply test configuration before database initialization
+    if test_config is not None:
+        app.config.update(test_config)
 
     os.makedirs(app.instance_path, exist_ok=True)
 
